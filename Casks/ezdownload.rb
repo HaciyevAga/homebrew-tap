@@ -1,12 +1,12 @@
 # frozen_string_literal: true
 
 cask "ezdownload" do
-  version "0.1.0"
-  sha256 "45ad66bdb73bfda8414bc9ce2ef786d56f762eb52bc90dc229d350effea920dc"
+  version "0.2.0"
+  sha256 "c405b3fd256c7bfbc3655c9a05566d9c71f774b4eb655e164cd4c2edd281310a"
 
   url "https://github.com/HaciyevAga/ezdownload/releases/download/v#{version}/EzDownload.zip"
   name "EzDownload"
-  desc "Menu bar video downloader for YouTube, TikTok, Instagram and Twitter"
+  desc "Menu bar video downloader for YouTube, TikTok, Instagram and other sites"
   homepage "https://github.com/HaciyevAga/ezdownload"
 
   depends_on arch: :arm64
